@@ -1,3 +1,4 @@
+
 from flask import Flask, jsonify, request, send_from_directory
 import json
 import sqlite3
@@ -24,6 +25,11 @@ client = (
     if GEMINI_API_KEY else None
 )
 
+
+# ==============================
+# 資料庫初始化
+# ==============================
+
 def init_db():
     with sqlite3.connect(DB_PATH) as conn:
         conn.execute("""
@@ -36,6 +42,16 @@ def init_db():
             )
         """)
         conn.commit()
+
+
+# 啟動網站時，先確認留言資料表存在
+# Render 使用 Gunicorn 啟動時也會執行這段
+init_db()
+
+
+# ==============================
+# 網站首頁與靜態檔案
+# ==============================
 
 @app.route("/")
 def home():
@@ -55,6 +71,11 @@ def js_files(filename):
 @app.route("/data/<path:filename>")
 def data_files(filename):
     return send_from_directory(BASE_DIR / "data", filename)
+
+
+# ==============================
+# 咖啡廳資料
+# ==============================
 
 def load_cafes():
     with DATA_PATH.open("r", encoding="utf-8") as file:
@@ -83,6 +104,7 @@ def get_cafes():
 
     return jsonify(cafes)
 
+
 @app.route("/api/moods", methods=["GET"])
 def get_moods():
     cafes = load_cafes()
@@ -95,12 +117,17 @@ def get_moods():
 
     return jsonify(results)
 
+
+# ==============================
+# AI 咖啡人格與推薦
+# ==============================
+
 @app.route("/api/ai-recommend", methods=["POST"])
 def ai_recommend():
 
     if client is None:
         return jsonify({
-            "error": "尚未設定 Gemini API Key，請檢查 .env 檔案。"
+            "error": "尚未設定 Gemini API Key，請檢查環境變數。"
         }), 500
 
     data = request.get_json(silent=True) or {}
@@ -196,6 +223,11 @@ def ai_recommend():
             "error": "AI 推薦服務目前發生問題，請稍後再試。"
         }), 500
 
+
+# ==============================
+# 訪客留言：讀取
+# ==============================
+
 @app.route("/api/reviews/<int:cafe_id>", methods=["GET"])
 def get_reviews(cafe_id):
 
@@ -220,6 +252,11 @@ def get_reviews(cafe_id):
     ]
 
     return jsonify(reviews)
+
+
+# ==============================
+# 訪客留言：新增
+# ==============================
 
 @app.route("/api/reviews/<int:cafe_id>", methods=["POST"])
 def add_review(cafe_id):
@@ -257,6 +294,11 @@ def add_review(cafe_id):
         "createdAt": now
     }), 201
 
+
+# ==============================
+# 訪客留言：刪除
+# ==============================
+
 @app.route(
     "/api/reviews/<int:cafe_id>/<int:review_id>",
     methods=["DELETE"]
@@ -280,6 +322,10 @@ def delete_review(cafe_id, review_id):
         "message": "留言已刪除"
     })
 
+
+# ==============================
+# 本機執行
+# ==============================
+
 if __name__ == "__main__":
-    init_db()
     app.run(debug=True)
