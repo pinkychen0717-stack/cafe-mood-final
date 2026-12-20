@@ -1,0 +1,696 @@
+[
+  {
+    "id": 1,
+    "name": "登波咖啡",
+    "area": "中山區",
+    "time_limit": "",
+    "outlet": "",
+    "description": "若要問我近期喝到最好喝的咖啡我肯定不假思索地跟你說是赤峰街上的 登波咖啡，短短開店幾年時間，Coffee Dumbo 已成為國際觀光客旅拍的台北景點之一，更是捷運中山站超火紅的個性咖啡店。",
+    "full_description": "若要問我近期喝到最好喝的咖啡我肯定不假思索地跟你說是赤峰街上的 登波咖啡 ，短短開店幾年時間， Coffee Dumbo 已成為國際觀光客旅拍的台北景點之一，更是捷運中山站超火紅的個性咖啡店，妙的是外帶登波咖啡的比內用還多，如果留心注意會看到很多年輕人手拿著登波咖啡逛赤峰街，而我要說的是原來冰咖啡可以做的這麼好喝，顛覆我的刻板印象只有 登波咖啡 啦!!!",
+    "address": "台北市中山區",
+    "hours": "依店家公告為準",
+    "image": "https://niniyeh.com/wp-content/uploads/2025/04/250314_5303.jpg",
+    "images": [
+      "https://niniyeh.com/wp-content/uploads/2025/04/250314_5303.jpg"
+    ],
+    "highlights": [],
+    "menu_highlights": [
+      {
+        "item": "冰咖啡",
+        "note": "而我要說的是原來冰咖啡可以做的這麼好喝"
+      }
+    ],
+    "moods": [
+      "拍照打卡"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Cộng Cà Phê共咖啡",
+    "area": "大安區",
+    "time_limit": "",
+    "outlet": "",
+    "description": "征服義大利人的越南網美咖啡廳『 Cộng Cà Phê 共咖啡』插旗台北啦，去年生完女兒都在家沒日沒夜地照顧寶寶，完全沒發摟越南超紅的 『Cộng Cà Phê共咖啡』已經來台。",
+    "full_description": "征服義大利人的越南網美咖啡廳『 Cộng Cà Phê 共咖啡』插旗台北啦，去年生完女兒都在家沒日沒夜地照顧寶寶，完全沒發摟越南超紅的 『Cộng Cà Phê共咖啡』已經來台，目前已經開出兩間店，我今天到訪是最新開的 『Cộng Cà Phê共咖啡 光復南店 』，想吃牛肉河粉只有這間開賣，招牌必喝的椰子咖啡之外，越南咖啡特色到底是甚麼，文裡也會一一介紹，這樣大家點餐會更輕鬆。",
+    "address": "台北市大安區",
+    "hours": "依店家公告為準",
+    "image": "https://niniyeh.com/wp-content/uploads/2025/08/250715_6220.jpg",
+    "images": [
+      "https://niniyeh.com/wp-content/uploads/2025/08/250715_6220.jpg"
+    ],
+    "highlights": [],
+    "menu_highlights": [
+      {
+        "item": "牛肉河粉",
+        "note": "想吃牛肉河粉只有這間開賣"
+      },
+      {
+        "item": "椰子咖啡",
+        "note": "招牌必喝的椰子咖啡之外"
+      },
+      {
+        "item": "越南咖啡",
+        "note": "越南咖啡特色到底是甚麼"
+      }
+    ],
+    "moods": [
+      "拍照打卡"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "奎士咖啡（CURISTA COFFEE）",
+    "area": "信義區",
+    "time_limit": "不限時",
+    "outlet": "有插座",
+    "description": "台北咖啡迷最近應該很興奮，絕美咖啡廳一間間開不停，台灣精品咖啡新創品牌 奎士咖啡（CURISTA COFFEE） 首間門市市府旗艦店落腳信義區，一開幕就很有氣勢。",
+    "full_description": "台北咖啡迷最近應該很興奮，絕美咖啡廳一間間開不停，台灣精品咖啡新創品牌 奎士咖啡（CURISTA COFFEE） 首間門市市府旗艦店落腳信義區，一開幕就很有氣勢，緊鄰信義區百貨和捷運市府站只要跨幾步就到， 奎士咖啡（CURISTA COFFEE） 市府旗艦店擁有百坪空間和北歐風格的簡約設計，也是圈了不少粉來朝聖，周邊上班族又多了一間台北不限時插座咖啡廳可以去囉。",
+    "address": "台北市信義區",
+    "hours": "依店家公告為準",
+    "image": "https://niniyeh.com/wp-content/uploads/2023/05/IMG_9254.jpg",
+    "images": [
+      "https://niniyeh.com/wp-content/uploads/2023/05/IMG_9254.jpg"
+    ],
+    "highlights": [],
+    "menu_highlights": [],
+    "moods": [
+      "讀書工作",
+      "拍照打卡"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "卡啡那（CAFFAINA）",
+    "area": "內湖區",
+    "time_limit": "不限時",
+    "outlet": "",
+    "description": "打著「全台最美公園咖啡館」響亮封號，從高雄一路紅到台北的 卡啡那（CAFFAINA），首間台北旗艦店落腳內湖科學園區，別具意義取名卡啡那內湖啟航館，一開幕遂成為內湖最火紅的咖啡館。",
+    "full_description": "打著「全台最美公園咖啡館」響亮封號，從高雄一路紅到台北的 卡啡那（CAFFAINA） ，首間台北旗艦店落腳內湖科學園區，別具意義取名卡啡那內湖啟航館，一開幕遂成為內湖最火紅的咖啡館，百坪佔地搭配千萬裝潢，讓人有偽出國的放鬆氣氛之外， 卡啡那（CAFFAINA） 提供數十種精品甜點，早午餐輕食以及各種鹹點，還有招牌經典法頌舒芙蕾、手沖咖啡多到讓人有選擇障礙，更加分的還有 卡啡那（CAFFAINA） 為 不限時咖啡廳 ，想坐多久聊多久都可以哦!",
+    "address": "台北市內湖區",
+    "hours": "依店家公告為準",
+    "image": "https://niniyeh.com/wp-content/uploads/2022/10/IMG_3902.jpg",
+    "images": [
+      "https://niniyeh.com/wp-content/uploads/2022/10/IMG_3902.jpg"
+    ],
+    "highlights": [
+      "手沖咖啡",
+      "人氣早午餐",
+      "特色下午茶甜點"
+    ],
+    "menu_highlights": [
+      {
+        "item": "法頌舒芙蕾",
+        "note": "還有招牌經典法頌舒芙蕾、手沖咖啡多到讓人有選擇障礙"
+      },
+      {
+        "item": "手沖咖啡",
+        "note": "還有招牌經典法頌舒芙蕾、手沖咖啡多到讓人有選擇障礙"
+      }
+    ],
+    "moods": [
+      "讀書工作",
+      "約會聊天",
+      "拍照打卡",
+      "休閒放鬆"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Remember Me 記得我咖啡 Café",
+    "area": "松山區",
+    "time_limit": "不限時",
+    "outlet": "",
+    "description": "台北深夜餐酒何其多，但深夜咖啡館寥寥無幾，名氣大的推屬小巨蛋附近 Remember Me 記得我咖啡Café，一週有五天營業至凌晨兩點，晚上還有 LIVE BAND 駐唱。",
+    "full_description": "台北深夜餐酒何其多，但深夜咖啡館寥寥無幾，名氣大的推屬小巨蛋附近 Remember Me 記得我咖啡Café ，一週有五天營業至凌晨兩點，晚上還有 LIVE BAND 駐唱，除了不限時咖啡廳是基本， Remember Me 記得我咖啡 Café還提供訂位服務，晚上睡不著覺，來這喝杯咖啡沉澱也很不錯。",
+    "address": "台北市松山區",
+    "hours": "依店家公告為準",
+    "image": "https://niniyeh.com/wp-content/uploads/2025/01/IMG_4730.jpg",
+    "images": [
+      "https://niniyeh.com/wp-content/uploads/2025/01/IMG_4730.jpg"
+    ],
+    "highlights": [
+      "夜間駐唱",
+      "深夜營業"
+    ],
+    "menu_highlights": [],
+    "moods": [
+      "讀書工作",
+      "約會聊天",
+      "休閒放鬆"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "早寓 At.First More",
+    "area": "大安區",
+    "time_limit": "",
+    "outlet": "有插座",
+    "description": "台北東區人氣早午餐《 早寓 》成立十年之際迎來了二店《 早寓 At.First More 》，同樣開在不遠處的東區巷弄，這次餐廳環境和餐點全面升級，設計寵物可落地區。",
+    "full_description": "台北東區人氣早午餐《 早寓 》成立十年之際迎來了二店《 早寓 At.First More 》，同樣開在不遠處的東區巷弄，這次餐廳環境和餐點全面升級，設計寵物可落地區、規劃親子廁所以及 Wi-Fi插電服務，你可以說《早寓 At.First More》是早午餐廳，但也是間多元咖啡廳，全天候供應早午餐盤，晚起的鳥兒也有得吃啦!!!",
+    "address": "台北市大安區",
+    "hours": "依店家公告為準",
+    "image": "https://niniyeh.com/wp-content/uploads/2025/04/250415_5526-1.jpg",
+    "images": [
+      "https://niniyeh.com/wp-content/uploads/2025/04/250415_5526-1.jpg"
+    ],
+    "highlights": [
+      "寵物友善",
+      "人氣早午餐"
+    ],
+    "menu_highlights": [
+      {
+        "item": "全天候供應早午餐盤",
+        "note": ""
+      }
+    ],
+    "moods": [
+      "讀書工作",
+      "約會聊天",
+      "拍照打卡"
+    ]
+  },
+  {
+    "id": 7,
+    "name": "8%ice CAFÉ",
+    "area": "大安區",
+    "time_limit": "",
+    "outlet": "",
+    "description": "最有氣質的台北咖啡廳 8%ice CAFÉ 永康公園店一直是訂位搶手的永康街美食，除了近捷運東門站的便利交通以及輕鬆實吃的義式料理。",
+    "full_description": "最有氣質的台北咖啡廳 8%ice CAFÉ 永康公園店一直是訂位搶手的永康街美食，除了近捷運東門站的便利交通以及輕鬆實吃的義式料理，最大亮點就是 8%ice CAFÉ 為全台唯一擁有弦樂團演奏的現場音樂咖啡廳，不管平假日來用餐都可以欣賞高規格弦樂演奏，搭配鋼琴、弦樂合奏的沉浸式體驗非常享受，原來聽演奏喝咖啡不用飛到威尼斯，到台北 8%ice CAFÉ 就可以啦!!",
+    "address": "台北市大安區",
+    "hours": "依店家公告為準",
+    "image": "https://niniyeh.com/wp-content/uploads/2024/06/240628_8716-2.jpg",
+    "images": [
+      "https://niniyeh.com/wp-content/uploads/2024/06/240628_8716-2.jpg"
+    ],
+    "highlights": [
+      "現場弦樂演奏"
+    ],
+    "menu_highlights": [
+      {
+        "item": "義式料理",
+        "note": "除了近捷運東門站的便利交通以及輕鬆實吃的義式料理"
+      }
+    ],
+    "moods": [
+      "休閒放鬆"
+    ]
+  },
+  {
+    "id": 8,
+    "name": "豆留森林",
+    "area": "士林區",
+    "time_limit": "",
+    "outlet": "",
+    "description": "台北最美咖啡廳 豆留森林 （CAMA COFFEE ROASTERS）位在陽明山仰德大道上的麥當勞旁邊，正對著中環集團打造的餐飲聚落比夢園區。",
+    "full_description": "台北最美咖啡廳 豆留森林 （CAMA COFFEE ROASTERS）位在陽明山仰德大道上的麥當勞旁邊，正對著中環集團打造的餐飲聚落比夢園區，步行到美軍宿舍群的草山小鎮也只要五分鐘，站在 豆留森林 （CAMA COFFEE ROASTERS）門外，櫻花桂花撲鼻，庭園造景石階小徑，還以為這是哪間日式湯屋，仔細一探才恍然大悟是Cama首家旗艦店，不愧是台北網美咖啡廳的代表之一。",
+    "address": "台北市士林區",
+    "hours": "依店家公告為準",
+    "image": "https://blogger.googleusercontent.com/img/a/AVvXsEiCsVCNxRQisLgQMCXZ0KX6FIABPgROHdvBiQwxc6ALBev31K7D1VMisIS4mYl_A1pgyuKg5G6rJgGDU40BFoBoek0IMj4qbrwSk1JqegTfIto2iEjebMmww_sTo0zF49Xul7Yah0t7_G5WO_Rg68N6lgECtAO9N8obOm20SGq8YAcP-75AL_ZQ20xXVA=s800",
+    "images": [
+      "https://blogger.googleusercontent.com/img/a/AVvXsEiCsVCNxRQisLgQMCXZ0KX6FIABPgROHdvBiQwxc6ALBev31K7D1VMisIS4mYl_A1pgyuKg5G6rJgGDU40BFoBoek0IMj4qbrwSk1JqegTfIto2iEjebMmww_sTo0zF49Xul7Yah0t7_G5WO_Rg68N6lgECtAO9N8obOm20SGq8YAcP-75AL_ZQ20xXVA=s800"
+    ],
+    "highlights": [
+      "日式庭園造景"
+    ],
+    "menu_highlights": [],
+    "moods": [
+      "拍照打卡",
+      "休閒放鬆"
+    ]
+  },
+  {
+    "id": 9,
+    "name": "幻猻家珈琲",
+    "area": "大同區",
+    "time_limit": "",
+    "outlet": "",
+    "description": "常在網路上閒逛久了，偶有聽到或看到的各種型態餐廳，就算沒有放到口袋裡留心著，也總會有些甚麼印象，譬如這次來到大稻埕尋幽探訪順便預備補點年貨，意外發現 幻猻家珈琲 竟然這麼低調隱密。",
+    "full_description": "常在網路上閒逛久了，偶有聽到或看到的各種型態餐廳，就算沒有放到口袋裡留心著，也總會有些甚麼印象，譬如這次來到大稻埕尋幽探訪順便預備補點年貨，意外發現 幻猻家珈琲 竟然這麼低調隱密，就藏身在迪化街不起眼的巷弄間，時間也搭得巧，吃飽飯走逛大稻埕商圈覺得有些疲累， 幻猻家珈琲 剛好有空位，遂上門品嘗這間台北有名的老宅咖啡廳吧!",
+    "address": "台北市大同區",
+    "hours": "依店家公告為準",
+    "image": "https://blogger.googleusercontent.com/img/a/AVvXsEgkPHBXIquX0iscKUOqVD3tADePfDOiO8yW6X2oi2VTQCRiX2uHv_pdnRAB88n2vedlj32e4QiLeHxKq_r0OhhH9k-G7CE2451xVIVD56yNrmTLtMIrAPlzAQM8qLiu7RRTMa2ob1FpTtIjuxI3KtOXP7vn_l0ruR8A9xxyd9iUmY3m7QyFF7P9GOqHZw=s800",
+    "images": [
+      "https://blogger.googleusercontent.com/img/a/AVvXsEgkPHBXIquX0iscKUOqVD3tADePfDOiO8yW6X2oi2VTQCRiX2uHv_pdnRAB88n2vedlj32e4QiLeHxKq_r0OhhH9k-G7CE2451xVIVD56yNrmTLtMIrAPlzAQM8qLiu7RRTMa2ob1FpTtIjuxI3KtOXP7vn_l0ruR8A9xxyd9iUmY3m7QyFF7P9GOqHZw=s800"
+    ],
+    "highlights": [
+      "老宅空間"
+    ],
+    "menu_highlights": [],
+    "moods": [
+      "休閒放鬆"
+    ]
+  },
+  {
+    "id": 10,
+    "name": "興波咖啡",
+    "area": "中正區",
+    "time_limit": "有限時",
+    "outlet": "無插座",
+    "description": "擁有世界級三冠王稱號的興波咖啡（Simple Kaffa），在限時用餐、無充電插座、以及早九晚六的營業時間等條件下，仍吸引許多咖啡愛好者前往，為得是品嘗一杯冠軍咖啡!!",
+    "full_description": "擁有世界級三冠王稱號的興波咖啡（Simple Kaffa），在限時用餐、無充電插座、以及早九晚六的營業時間等條件下，仍吸引許多咖啡愛好者前往，為得是品嘗一杯冠軍咖啡!!創辦人自2013年起蟬聯三屆台灣咖啡大師賽冠軍，2016年終於獲獎下WBC世界咖啡大賽冠軍，隨後以興波咖啡Simple Kaffa2.0 之姿開設在華山文創園區附近，當年度就獲選國際旅遊網站 Big 7 Travel「世界最佳50間咖啡館」與「亞洲最佳50間咖啡館」雙料冠軍，而有了世界級三冠王咖啡館的別稱，假日排隊總是常態，想要悠閒喝就平日來這冠軍咖啡廳吧!",
+    "address": "台北市中正區",
+    "hours": "依店家公告為準",
+    "image": "https://niniyeh.com/wp-content/uploads/2025/02/211013_1764-3.jpg",
+    "images": [
+      "https://niniyeh.com/wp-content/uploads/2025/02/211013_1764-3.jpg"
+    ],
+    "highlights": [
+      "世界冠軍咖啡"
+    ],
+    "menu_highlights": [],
+    "moods": [
+      "休閒放鬆"
+    ]
+  },
+  {
+    "id": 11,
+    "name": "福里安花神咖啡",
+    "area": "信義區",
+    "time_limit": "",
+    "outlet": "",
+    "description": "歐洲最古老咖啡廳 福里安花神咖啡 （Caffè Florian），全球第六間海外分店落腳台北信義新光 A9，橫跨 300 多年歷史至今不墜，被譽為全球最美咖啡廳之封號。",
+    "full_description": "歐洲最古老咖啡廳 福里安花神咖啡 （Caffè Florian），全球第六間海外分店落腳台北信義新光 A9， 橫跨 300 多年歷史至今不墜，被譽為全球最美咖啡廳之封號，更成為遊客訪義大利威尼斯的指標性美食景點， 接待無數明星、藝術家、文學家、政商名人等貴族圈，現在，只要逛街累了，就可以走進福里安花神咖啡 Caffè Florian 信義A9館啜飲百年咖啡，不知道這杯咖啡給卓別林帶來了多少靈感與創意呢！",
+    "address": "台北市信義區",
+    "hours": "依店家公告為準",
+    "image": "https://1.bp.blogspot.com/-UjB_t2Xhs1A/YVscJ8voqnI/AAAAAAANwUc/OhNjod-57bwT9tcEc17nqB8LZtLQSxdoACLcBGAsYHQ/s800/00.jpg",
+    "images": [
+      "https://1.bp.blogspot.com/-UjB_t2Xhs1A/YVscJ8voqnI/AAAAAAANwUc/OhNjod-57bwT9tcEc17nqB8LZtLQSxdoACLcBGAsYHQ/s800/00.jpg"
+    ],
+    "highlights": [],
+    "menu_highlights": [],
+    "moods": [
+      "拍照打卡"
+    ]
+  },
+  {
+    "id": 12,
+    "name": "PRESERVE",
+    "area": "士林區",
+    "time_limit": "",
+    "outlet": "",
+    "description": "台北大巨蛋美食 PRESERVE 是 Miacucina旗下最新的蔬食品牌，身為她們家的粉，我一定要追起來。",
+    "full_description": "台北大巨蛋美食 PRESERVE 是 Miacucina旗下最新的蔬食品牌，身為她們家的粉，我一定要追起來。認真來說以酪梨早午餐為主題的咖啡廳 PRESERVE首店是開在天母，而迅速打開知名度的還是這間大巨蛋店，連肉食族都能吃得滿意，每天還有新鮮出爐的手作麵包，不僅外帶，也能在餐廳內享用。",
+    "address": "台北市士林區",
+    "hours": "依店家公告為準",
+    "image": "https://niniyeh.com/wp-content/uploads/2024/11/2401028_4318.jpg",
+    "images": [
+      "https://niniyeh.com/wp-content/uploads/2024/11/2401028_4318.jpg"
+    ],
+    "highlights": [
+      "人氣早午餐"
+    ],
+    "menu_highlights": [
+      {
+        "item": "酪梨早午餐",
+        "note": "認真來說以酪梨早午餐為主題的咖啡廳 PRESERVE首店是開在天母"
+      },
+      {
+        "item": "手作麵包",
+        "note": "每天還有新鮮出爐的手作麵包"
+      }
+    ],
+    "moods": [
+      "約會聊天"
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Woolloomooloo",
+    "area": "信義區",
+    "time_limit": "",
+    "outlet": "",
+    "description": "Woolloomooloo 是台北有名的紐澳風格餐廳，從富錦街人氣咖啡廳跨足信義區開設分店，Woolloomooloo 信義店 位於信義路四段上卻不太引人注意。",
+    "full_description": "Woolloomooloo 是台北有名的紐澳風格餐廳，從富錦街人氣咖啡廳跨足信義區開設分店， Woolloomooloo 信義店 位於信義路四段上卻不太引人注意，沒有明顯招牌和行銷宣傳，靠著口碑短短幾年就累積三千多則google評論，特別在於Woolloomooloo不僅是間咖啡廳，也是餐酒館、酒吧和甜點店，開放式的用餐環境以及全日供餐，能滿足不同時段，各種聚餐需求！",
+    "address": "台北市信義區",
+    "hours": "依店家公告為準",
+    "image": "https://niniyeh.com/wp-content/uploads/2022/10/IMG_4453.jpg",
+    "images": [
+      "https://niniyeh.com/wp-content/uploads/2022/10/IMG_4453.jpg"
+    ],
+    "highlights": [
+      "特色下午茶甜點"
+    ],
+    "menu_highlights": [],
+    "moods": [
+      "約會聊天"
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Komeda’s Coffee 客美多咖啡",
+    "area": "中正區",
+    "time_limit": "不限時",
+    "outlet": "有插座",
+    "description": "Komeda’s Coffee 客美多咖啡 是來自於日本名古屋的名店，現在不用到日本也可以吃的到，這次造訪的是位於華山商圈的其中一間分店。",
+    "full_description": "Komeda’s Coffee 客美多咖啡 是來自於日本名古屋的名店，現在不用到日本也可以吃的到，這次造訪的是位於華山商圈的其中一間分店，客美多咖啡華山杭南店，餐廳位置距離 捷運善導寺站 5號出口只要5分鐘的時間就可以抵達，主打不限時插座咖啡店，還有「活力朝食」點咖啡送早點方案，對於每天被迫早起的上班族，不失是一個小確幸。",
+    "address": "台北市中正區",
+    "hours": "依店家公告為準",
+    "image": "https://niniyeh.com/wp-content/uploads/2022/12/IMG_0070.jpg",
+    "images": [
+      "https://niniyeh.com/wp-content/uploads/2022/12/IMG_0070.jpg"
+    ],
+    "highlights": [],
+    "menu_highlights": [
+      {
+        "item": "活力朝食",
+        "note": "還有「活力朝食」點咖啡送早點方案"
+      }
+    ],
+    "moods": [
+      "讀書工作"
+    ]
+  },
+  {
+    "id": 15,
+    "name": "羊毛與花 ‧ 光點",
+    "area": "中山區",
+    "time_limit": "不限時",
+    "outlet": "",
+    "description": "坐在台北三級古蹟裡喝咖啡是甚麼感覺？",
+    "full_description": "坐在台北三級古蹟裡喝咖啡是甚麼感覺？近捷運中山站的 羊毛與花 不僅是間甜點下午茶咖啡廳，也是 台北人氣早午餐餐廳 ，儘管不接受訂位，一率採現場候位入座，羊毛與花中山光點熱度不減，依舊是南西商圈必訪的 中山站美食 ，二樓還是一間小酒館型態，餐點多元，羊毛與花 ‧ 光點晚上六點之後採不限時，晚上相約用餐也蠻輕鬆的，氣氛也很美呢!",
+    "address": "台北市中山區",
+    "hours": "依店家公告為準",
+    "image": "https://niniyeh.com/wp-content/uploads/2023/01/IMG_6858.jpg",
+    "images": [
+      "https://niniyeh.com/wp-content/uploads/2023/01/IMG_6858.jpg"
+    ],
+    "highlights": [
+      "古蹟老宅空間",
+      "人氣早午餐",
+      "特色下午茶甜點"
+    ],
+    "menu_highlights": [],
+    "moods": [
+      "讀書工作",
+      "約會聊天"
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Angel Cafe",
+    "area": "大安區",
+    "time_limit": "",
+    "outlet": "",
+    "description": "近幾年 永康街美食商圈 淡不少，新品牌餐飲商店來來去去，幾個月再看，都有些變化，唯獨 ANGEL CAFE 不太受影響，仍然坐穩永康街長青咖啡廳。",
+    "full_description": "近幾年 永康街美食商圈 淡不少，新品牌餐飲商店來來去去，幾個月再看，都有些變化，唯獨 ANGEL CAFE 不太受影響，仍然坐穩永康街長青咖啡廳，更在天母開設 ANGEL II；ANGEL CAFE就位在永康街主幹道上，鄰近永康公園旁，從捷運東門站5號出口約步行五分鐘，門外種滿了植栽，幾乎把進出口都擋住了。",
+    "address": "台北市大安區",
+    "hours": "依店家公告為準",
+    "image": "https://1.bp.blogspot.com/-srErb8GCDiI/YaHvTr_foXI/AAAAAAAOHXA/CyuDDu69qPwF312BPK2hiPIDhoT24AUcACLcBGAsYHQ/s1200/00.jpg",
+    "images": [
+      "https://1.bp.blogspot.com/-srErb8GCDiI/YaHvTr_foXI/AAAAAAAOHXA/CyuDDu69qPwF312BPK2hiPIDhoT24AUcACLcBGAsYHQ/s1200/00.jpg"
+    ],
+    "highlights": [],
+    "menu_highlights": [],
+    "moods": [
+      "休閒放鬆"
+    ]
+  },
+  {
+    "id": 17,
+    "name": "荷蘭小鬆餅",
+    "area": "中山區",
+    "time_limit": "",
+    "outlet": "",
+    "description": "捷運 中山站美食 南西商圈咖啡廳密集，是台北喝下午茶的好去處，隱身南京西路窄巷裡的 荷蘭小鬆餅 低調到讓人錯身而過，人氣卻是堪比南西中山商圈幾間大品牌鬆餅咖啡廳。",
+    "full_description": "捷運 中山站美食 南西商圈咖啡廳密集，是台北喝下午茶的好去處，隱身南京西路窄巷裡的 荷蘭小鬆餅 低調到讓人錯身而過，人氣卻是堪比南西中山商圈幾間大品牌鬆餅咖啡廳，很適合和好朋友輕鬆簡單約會吃早午餐和下午茶的小店，荷蘭小鬆餅 Poffertjes cafe除了本次到訪的南西中山店，還有長安創始店!",
+    "address": "台北市中山區",
+    "hours": "依店家公告為準",
+    "image": "https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRmLqLpPHxXRcnsSMWtNluRgYEVaBqTYvVa1WuwxBsSNARz3lxyeAN5Hh46k7yoOzcHG1Iwf80h7oiw0FTJqkfyk1xM4D-IoPvf8SOyqCPhbOo9nF8x8fqqAVgYzF9MPxtoRBpMGqIyyLb45wIuk9gPd2LaYjhVAso7MiUAwwshqPqfpUblkhG5eDA/s1200/IMG_2962.JPG?resize=900%2C600&ssl=1",
+    "images": [
+      "https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRmLqLpPHxXRcnsSMWtNluRgYEVaBqTYvVa1WuwxBsSNARz3lxyeAN5Hh46k7yoOzcHG1Iwf80h7oiw0FTJqkfyk1xM4D-IoPvf8SOyqCPhbOo9nF8x8fqqAVgYzF9MPxtoRBpMGqIyyLb45wIuk9gPd2LaYjhVAso7MiUAwwshqPqfpUblkhG5eDA/s1200/IMG_2962.JPG?resize=900%2C600&ssl=1"
+    ],
+    "highlights": [
+      "人氣早午餐"
+    ],
+    "menu_highlights": [
+      {
+        "item": "荷蘭小鬆餅",
+        "note": "隱身南京西路窄巷裡的 荷蘭小鬆餅 低調到讓人錯身而過"
+      }
+    ],
+    "moods": [
+      "約會聊天"
+    ]
+  },
+  {
+    "id": 18,
+    "name": "勺日咖啡廳",
+    "area": "中山區",
+    "time_limit": "",
+    "outlet": "",
+    "description": "以韓式可頌鬆餅而廣為人知的 勺日咖啡廳 繼台北東區後終於開了二店，進駐大直最新百貨NOKE忠泰樂生活，同樣延續品牌形象，以簡約裸透的用餐空間搭配居家選物為概念，挑高落地窗攬入大直美麗華摩天輪美景。",
+    "full_description": "以韓式可頌鬆餅而廣為人知的 勺日咖啡廳 繼台北東區後終於開了二店，進駐大直最新百貨NOKE忠泰樂生活，同樣延續品牌形象，以簡約裸透的用餐空間搭配居家選物為概念，挑高落地窗攬入大直美麗華摩天輪美景，氣氛相當不錯，很適合姊妹淘來場 台北早午餐 約會，且勺日咖啡忠泰樂生活店菜單設計更多元，除了早午餐、下午茶等選項，也特別推出晚餐時段的輕食選擇，逛街累了也能來順便坐坐，購物還兼用餐呢。",
+    "address": "台北市中山區",
+    "hours": "依店家公告為準",
+    "image": "https://niniyeh.com/wp-content/uploads/2023/09/IMG_9107-2.jpg",
+    "images": [
+      "https://niniyeh.com/wp-content/uploads/2023/09/IMG_9107-2.jpg"
+    ],
+    "highlights": [
+      "人氣早午餐"
+    ],
+    "menu_highlights": [
+      {
+        "item": "韓式可頌鬆餅",
+        "note": "以韓式可頌鬆餅而廣為人知的 勺日咖啡廳 繼台北東區後終於開了二店"
+      }
+    ],
+    "moods": [
+      "約會聊天",
+      "拍照打卡"
+    ]
+  },
+  {
+    "id": 19,
+    "name": "冉冉生活",
+    "area": "南港區",
+    "time_limit": "不限時",
+    "outlet": "",
+    "description": "於2019 年開幕的 冉冉生活 (Coppii Lumii living coffee)南港經貿店，短短幾年以南港美食之最美早午餐之姿站穩腳步，假日更是從早排到下午的 不限時咖啡廳 名店。",
+    "full_description": "於2019 年開幕的 冉冉生活 (Coppii Lumii living coffee)南港經貿店 ，短短幾年以南港美食之最美早午餐之姿站穩腳步，假日更是從早排到下午的 不限時咖啡廳 名店，不論是點份小法國早午餐，還是點杯咖啡配招牌肉桂捲，都是南港早晨的小確幸；冉冉生活 (Coppii Lumii living coffee)雖以咖啡廳為號召，但餐點品項豐富而多元，從最具招牌的早午餐盤、沙拉開始，延伸到下午茶時段的鬆餅、蛋糕、正餐時段的義式燉飯、義大利麵、美式漢堡，平日時段還有短法堡，每天營業至晚間九點，不僅可以當作咖啡廳，也可以兼具餐廳功能了。",
+    "address": "台北市南港區",
+    "hours": "依店家公告為準",
+    "image": "https://1.bp.blogspot.com/-DeKcmKi7xrM/YIGB-7qCozI/AAAAAAAMVgM/o1xk9dGYwYYEwpQhtEULOSifM9Gb3QAJACLcBGAsYHQ/s1200/00.jpg",
+    "images": [
+      "https://1.bp.blogspot.com/-DeKcmKi7xrM/YIGB-7qCozI/AAAAAAAMVgM/o1xk9dGYwYYEwpQhtEULOSifM9Gb3QAJACLcBGAsYHQ/s1200/00.jpg"
+    ],
+    "highlights": [
+      "人氣早午餐"
+    ],
+    "menu_highlights": [
+      {
+        "item": "肉桂捲",
+        "note": "還是點杯咖啡配招牌肉桂捲"
+      }
+    ],
+    "moods": [
+      "讀書工作",
+      "約會聊天",
+      "拍照打卡"
+    ]
+  },
+  {
+    "id": 20,
+    "name": "M One Cafe",
+    "area": "信義區",
+    "time_limit": "",
+    "outlet": "",
+    "description": "貴婦早午餐之稱的 M One Cafe 進駐 台北信義區美食 了，是橘色餐飲集團繼 橘色涮涮屋 後再度有品牌插旗信義商圈，版圖從東區延伸到信義區跨足台北最熱鬧的兩大商圈。",
+    "full_description": "貴婦早午餐之稱的 M One Cafe 進駐 台北信義區美食 了，是橘色餐飲集團繼 橘色涮涮屋 後再度有品牌插旗信義商圈，版圖從東區延伸到信義區跨足台北最熱鬧的兩大商圈，M One Cafe轉眼已邁入十個年頭，因服務名人貴婦的頂級按摩芳療 M One SPA 而誕生的早午餐咖啡廳，而如今在信義A11館二店則是與大安店截然不同的用餐氛圍，但同樣帶著時尚氣息，無疑是信義區最美的早午餐咖啡廳，內行的饕客們都知道必點 M One Cafe 蛋捲系列以及薯絲，可以自選麵包種類以及蛋的料理方式，就像是貴婦到了五星級飯店一樣，其他輕食類像是班尼迪克蛋、三明治等鹹點都有哦!",
+    "address": "台北市信義區",
+    "hours": "依店家公告為準",
+    "image": "https://1.bp.blogspot.com/-Nf9Ckg9aFOM/YRj0arraTSI/AAAAAAANVL4/6pVaOkJQVusW8OGyO2yXRqAMyIGxTCUOgCLcBGAsYHQ/s800/00.jpg",
+    "images": [
+      "https://1.bp.blogspot.com/-Nf9Ckg9aFOM/YRj0arraTSI/AAAAAAANVL4/6pVaOkJQVusW8OGyO2yXRqAMyIGxTCUOgCLcBGAsYHQ/s800/00.jpg"
+    ],
+    "highlights": [
+      "人氣早午餐"
+    ],
+    "menu_highlights": [],
+    "moods": [
+      "約會聊天",
+      "拍照打卡"
+    ]
+  },
+  {
+    "id": 21,
+    "name": "BUNA CAF’E 布納咖啡館 內湖館",
+    "area": "台北市",
+    "time_limit": "不限時",
+    "outlet": "有插座",
+    "description": "發跡於桃園的布納咖啡館 (BUNA CAF’E)，以每年開一家分店的氣勢快速擴張版圖，目前擁有桃園藝文、桃園中壢、新北林口、台北新莊、台北內湖以及台北信義等六家分店，以新連鎖咖啡廳姿態竄起，除了咖啡品質。",
+    "full_description": "發跡於桃園的布納咖啡館 (BUNA CAF’E)，以每年開一家分店的氣勢快速擴張版圖，目前擁有桃園藝文、桃園中壢、新北林口、台北新莊、台北內湖以及台北信義等六家分店，以新連鎖咖啡廳姿態竄起，除了咖啡品質、用餐環境之營造，最得人心應該是細微親切的服務，與連鎖咖啡廳隨興半自助式的經營模式更有溫度， 布納咖啡館 (BUNA CAF’E) 部分座位設有插座，且提供各種商業、藝文、旅遊美食等雜誌刊物，強調 不限時咖啡廳 ，低消為一杯飲品或一份餐點，不包含酒類與蛋糕，自由工作者帶著筆電坐整個下午都沒有關係!",
+    "address": "台北市台北市",
+    "hours": "依店家公告為準",
+    "image": "https://1.bp.blogspot.com/-O0q__MNBUN4/YR_BSm20obI/AAAAAAANYaY/wJjZ9wlMhRQilGIWkxHE81K9elmR5Y9YwCLcBGAsYHQ/s800/00.jpg",
+    "images": [
+      "https://1.bp.blogspot.com/-O0q__MNBUN4/YR_BSm20obI/AAAAAAANYaY/wJjZ9wlMhRQilGIWkxHE81K9elmR5Y9YwCLcBGAsYHQ/s800/00.jpg"
+    ],
+    "highlights": [],
+    "menu_highlights": [],
+    "moods": [
+      "讀書工作"
+    ]
+  },
+  {
+    "id": 22,
+    "name": "福來許珈琲館 Fleisch Café",
+    "area": "大同區",
+    "time_limit": "",
+    "outlet": "",
+    "description": "大稻埕名店 福來許珈琲館 (Fleisch Café) 是大稻埕火紅的老牌咖啡館，正對在迪化街霞海城隍廟前，有別於老宅三進式的傳統別院。",
+    "full_description": "大稻埕名店 福來許珈琲館 (Fleisch Café) 是大稻埕火紅的老牌咖啡館，正對在迪化街霞海城隍廟前，有別於老宅三進式的傳統別院，直立獨棟的福來許珈琲館 (Fleisch Café)散發獨樹一幟的老味道，把時空拉回舊時光的黃金年代，店裡刻意保留古樸元素，體現傳統農村本性，散發老靈魂的調性，超級好拍!大稻埕福來許珈琲館(Fleisch Café) 餐點品項多元，碗公沙拉、早午餐、燉飯排餐都有，咖啡系列最推薦陳香拿鐵，感受以碗就口的中式喝法吧!",
+    "address": "台北市大同區",
+    "hours": "依店家公告為準",
+    "image": "https://1.bp.blogspot.com/-OIn7-9ts5TI/YEy9_ontYAI/AAAAAAAL54M/zbpZNoqjeWMXVfIcRwx02R-gaXc-2SPwACLcBGAsYHQ/s800/00.jpg",
+    "images": [
+      "https://1.bp.blogspot.com/-OIn7-9ts5TI/YEy9_ontYAI/AAAAAAAL54M/zbpZNoqjeWMXVfIcRwx02R-gaXc-2SPwACLcBGAsYHQ/s800/00.jpg"
+    ],
+    "highlights": [
+      "老宅空間",
+      "人氣早午餐"
+    ],
+    "menu_highlights": [],
+    "moods": [
+      "約會聊天",
+      "休閒放鬆"
+    ]
+  },
+  {
+    "id": 23,
+    "name": "Miss V Bakery Cafe 赤峰店",
+    "area": "中山區",
+    "time_limit": "",
+    "outlet": "",
+    "description": "近幾年台北咖啡廳吹起 肉桂捲風潮，甚至在東區辦起了肉桂捲快閃市集，其中一定得知道肉桂捲咖啡廳鼻祖『Miss V Bakery Cafe』，靠著多種口味肉桂捲打響名號，火速在敦化北路開分店。",
+    "full_description": "近幾年台北咖啡廳吹起 肉桂捲風潮，甚至在東區辦起了肉桂捲快閃市集，其中一定得知道肉桂捲咖啡廳鼻祖『Miss V Bakery Cafe』，靠著多種口味肉桂捲打響名號，火速在敦化北路開分店，不僅是赤峰街最火熱的咖啡廳，也是最熱門的台北甜點下午茶，如果是肉桂控。",
+    "address": "台北市中山區",
+    "hours": "依店家公告為準",
+    "image": "https://1.bp.blogspot.com/-wBQFwvuvy9U/YJFbF2ice9I/AAAAAAAMa8I/yszzGP3ShncAdGpr1S0-q_xGKTnzIDZFwCLcBGAsYHQ/s800/0504-00.jpg",
+    "images": [
+      "https://1.bp.blogspot.com/-wBQFwvuvy9U/YJFbF2ice9I/AAAAAAAMa8I/yszzGP3ShncAdGpr1S0-q_xGKTnzIDZFwCLcBGAsYHQ/s800/0504-00.jpg"
+    ],
+    "highlights": [
+      "特色下午茶甜點"
+    ],
+    "menu_highlights": [
+      {
+        "item": "肉桂捲",
+        "note": "近幾年台北咖啡廳吹起 肉桂捲風潮"
+      }
+    ],
+    "moods": [
+      "約會聊天"
+    ]
+  },
+  {
+    "id": 24,
+    "name": "蜂大咖啡",
+    "area": "萬華區",
+    "time_limit": "",
+    "outlet": "",
+    "description": "位在成都路上的 蜂大咖啡 從捷運西門站1號出來步行3分鐘就到，穿越整排騎樓下方還沒到店鋪前就先聞到瀰漫街道的咖啡香，豈止香氣，就連人潮也漫出峰大咖啡的小店入口，排隊買餅乾零食的。",
+    "full_description": "位在成都路上的 蜂大咖啡 從捷運西門站1號出來步行3分鐘就到，穿越整排騎樓下方還沒到店鋪前就先聞到瀰漫街道的咖啡香，豈止香氣，就連人潮也漫出峰大咖啡的小店入口，排隊買餅乾零食的、等著選咖啡豆的客人們川流不息，把店門口擠得水洩不通，橫跨一甲子的蜂大咖啡隨處可見老氣息，幾近失傳的中式糕餅像核桃酥、雞蛋餅、綠豆糕、花生糕、杏仁餅、南棗核桃糕，看似配著西式咖啡帶點突兀，但卻是 蜂大咖啡 獨有的特色，別家咖啡廳吃不到!",
+    "address": "台北市萬華區",
+    "hours": "依店家公告為準",
+    "image": "https://niniyeh.com/wp-content/uploads/2021/01/20210109-IMG_1734_1.jpg",
+    "images": [
+      "https://niniyeh.com/wp-content/uploads/2021/01/20210109-IMG_1734_1.jpg"
+    ],
+    "highlights": [],
+    "menu_highlights": [],
+    "moods": [
+      "休閒放鬆"
+    ]
+  },
+  {
+    "id": 25,
+    "name": "星乃珈琲店",
+    "area": "士林區",
+    "time_limit": "",
+    "outlet": "",
+    "description": "來自名古屋的 星乃珈琲店HOSHINO COFFEE 三號店落腳天母新光三越，每當行駛在天母東路上，看著樹蔭中透出星乃珈琲店HOSHINO COFFEE玻璃櫥窗，總是特別美好。",
+    "full_description": "來自名古屋的 星乃珈琲店HOSHINO COFFEE 三號店落腳天母新光三越，每當行駛在天母東路上，看著樹蔭中透出星乃珈琲店HOSHINO COFFEE玻璃櫥窗，總是特別美好，遂找了獨享的午後時光，挑了靠窗角落安靜地品嘗招牌烤舒芙蕾熱蛋糕，吸啜著來自日本的咖啡香，是必吃台北甜點下午茶咖啡廳。",
+    "address": "台北市士林區",
+    "hours": "依店家公告為準",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYnWfr_OcsJlgZrBW5Cm6uJB12EDKRZN5wFCG7A_Gq0_IzlQ5B2MMvl3EjejSeqqb2PppnFUcaPlSOVPd2-37oeU9-ypHHQxCMRUsElZOVsYOM4-J3EUuFDrN5hMb-s4FdqeFP8a2sobpOQjq1tdRzj9LFjHpvkCs0g-5DWLcW0oiVZFHqCv4qCqhppg/s1600/00.jpg",
+    "images": [
+      "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYnWfr_OcsJlgZrBW5Cm6uJB12EDKRZN5wFCG7A_Gq0_IzlQ5B2MMvl3EjejSeqqb2PppnFUcaPlSOVPd2-37oeU9-ypHHQxCMRUsElZOVsYOM4-J3EUuFDrN5hMb-s4FdqeFP8a2sobpOQjq1tdRzj9LFjHpvkCs0g-5DWLcW0oiVZFHqCv4qCqhppg/s1600/00.jpg"
+    ],
+    "highlights": [
+      "特色下午茶甜點"
+    ],
+    "menu_highlights": [
+      {
+        "item": "舒芙蕾",
+        "note": "挑了靠窗角落安靜地品嘗招牌烤舒芙蕾熱蛋糕"
+      }
+    ],
+    "moods": [
+      "讀書工作",
+      "約會聊天"
+    ]
+  },
+  {
+    "id": 26,
+    "name": "湛盧咖啡",
+    "area": "大安區",
+    "time_limit": "",
+    "outlet": "",
+    "description": "台北著名的連鎖咖啡店 湛盧咖啡 是許多商務人士的最愛，不論在首訪的東區湛盧還是內湖科學園區內的湛盧咖啡，平假日的人潮都不少，咖啡廳有多款系列咖啡，提供自家配方豆。",
+    "full_description": "台北著名的連鎖咖啡店 湛盧咖啡 是許多商務人士的最愛，不論在首訪的東區湛盧還是內湖科學園區內的湛盧咖啡，平假日的人潮都不少，咖啡廳有多款系列咖啡，提供自家配方豆、莊園精品咖啡豆等手沖咖啡，並細寫各種原豆產區、烘焙度、處理方式和風味，特別說明咖啡前中後期的風味變化，以及氣味描述，讓每位來品嚐咖啡的都能找到自己最喜愛的香氣，假日還有限定版早午餐哦!",
+    "address": "台北市大安區",
+    "hours": "依店家公告為準",
+    "image": "https://1.bp.blogspot.com/-yImY6UGVCqY/Xoqsp7-HB3I/AAAAAAADXkc/auQxTQvBGEEHD8bYMB8zQSKc2abUj64IwCKgBGAsYHg/s800/01.jpg",
+    "images": [
+      "https://1.bp.blogspot.com/-yImY6UGVCqY/Xoqsp7-HB3I/AAAAAAADXkc/auQxTQvBGEEHD8bYMB8zQSKc2abUj64IwCKgBGAsYHg/s800/01.jpg"
+    ],
+    "highlights": [
+      "莊園精品豆",
+      "手沖咖啡",
+      "人氣早午餐"
+    ],
+    "menu_highlights": [
+      {
+        "item": "手沖咖啡",
+        "note": "提供自家配方豆、莊園精品咖啡豆等手沖咖啡"
+      },
+      {
+        "item": "自家配方豆",
+        "note": "提供自家配方豆、莊園精品咖啡豆等手沖咖啡"
+      }
+    ],
+    "moods": [
+      "約會聊天"
+    ]
+  },
+  {
+    "id": 27,
+    "name": "硬咖啡",
+    "area": "大安區",
+    "time_limit": "",
+    "outlet": "",
+    "description": "兩大冠軍師傅聯名合開的 硬咖啡(CAFE!N) ，並找來藝術界大師 Filip Pagowski 為咖啡打造高質感的品牌形象，簡約到讓人印象深刻的黑白咖啡廳，一開店迅速成為IG最熱門的打卡景點，標誌性的!",
+    "full_description": "兩大冠軍師傅聯名合開的 硬咖啡(CAFE!N) ，並找來藝術界大師 Filip Pagowski 為咖啡打造高質感的品牌形象，簡約到讓人印象深刻的黑白咖啡廳，一開店迅速成為IG最熱門的打卡景點，標誌性的!驚嘆號圖騰成為現在東區街頭最潮的外帶咖啡杯，幾年間已成為台北街頭知名的連鎖咖啡店，由杯測冠軍師所親自選豆條配的冠軍咖啡之外，也提供手沖精品咖啡，或是加入牛奶、黑糖、巧克力等特調咖啡，隨時享喝咖啡就帶著走吧! 台北捷運四通八達，必然成為當地人與旅客尋找美食的最好交通工具。無論是居住多年還是短暫造訪，只需一張悠遊卡便能輕鬆搭捷運至各大商圈。以下展開文湖線、淡水信義線、松山新店線、板南線及中和蘆洲線，整理出各大熱門捷運站附近的美食餐廳，為您提供便利又豐富的美食指南，讓您輕鬆跟著捷運線吃遍台北！ 在台北，想品味美食又不想花大錢，小吃是最佳選擇。不僅能滿足口腹之慾，還能輕鬆在百元內解決一餐。以下整理了台北經典小吃，不僅涵蓋必比登推薦的小吃名單，還有幾家深受旅客喜愛、極具在地風味的街頭小吃與排隊名店，讓你吃得豐富又不傷荷包，當個幸福的孤獨美食家也不錯！ 以下整理出台北各類型的餐廳懶人包，讓您可以依照聚會所需要的情境，找到符合預期的餐廳，例如浪漫約會的約會推薦餐廳、特色餐酒館；長輩聚餐的包廂餐廳、台菜餐廳；需要儀式感生日餐廳或是特殊節日的母親節餐廳、聖誕節餐廳等，都在以下懶人包裡面可找到。 台北美食多元豐富，從捷運沿線到知名夜市，每區都有獨特的美食推薦。內湖、信義、大安等地涵蓋早午餐、麻辣鍋、餐酒館等多種選擇，滿足不同聚餐需求。東湖、松山、永康街則擁有台式小吃、眷村菜、越南、日式等異國料理。萬華與西門町匯集了焢肉飯、水煎包等在地古早味，士林、南港與天母美食則兼具米其林餐廳和平價小吃。此外，貓空、陽明山景觀餐廳可讓人享受自然風光。台北夜市如寧夏、士林、臨江等，更有小吃和街邊美食，都是不可錯過的爆食地獄。",
+    "address": "台北市大安區",
+    "hours": "依店家公告為準",
+    "image": "https://1.bp.blogspot.com/-LvQa-f7B6oo/XDsw0sTtUAI/AAAAAAACtkw/zzSMd-YiUHwh9hFfL3BBmPh5oz_3nS4qwCKgBGAs/s800/01.jpg",
+    "images": [
+      "https://1.bp.blogspot.com/-LvQa-f7B6oo/XDsw0sTtUAI/AAAAAAACtkw/zzSMd-YiUHwh9hFfL3BBmPh5oz_3nS4qwCKgBGAs/s800/01.jpg",
+      "https://niniyeh.com/wp-content/uploads/2024/04/IMG_2293.jpg",
+      "https://niniyeh.com/wp-content/uploads/2023/05/20230506-IMG_3363.jpg",
+      "https://niniyeh.com/wp-content/uploads/2024/05/IMG_7632-88.jpg"
+    ],
+    "highlights": [
+      "世界冠軍咖啡",
+      "手沖咖啡",
+      "人氣早午餐"
+    ],
+    "menu_highlights": [],
+    "moods": [
+      "約會聊天",
+      "拍照打卡"
+    ]
+  }
+]

@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafe Mood｜台北咖啡廳探索</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <a href="#home" class="logo">Cafe Mood<span>.</span></a>
+
+        <nav>
+            <a href="#home">首頁</a>
+            <a href="#explore">探索咖啡廳</a>
+            <a href="#recommend">風格推薦</a>
+            <a href="#ai-mood">AI Coffee Mood</a>
+            <a href="#favorites">我的收藏 <span class="nav-fav-count" id="navFavCount">(0)</span></a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- 首頁主視覺 -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="eyebrow">YOUR DAILY CAFE GUIDE</p>
+
+                <h1>Find Your Cafe,<br>Match Your Mood.</h1>
+
+                <p class="hero-description">
+                    探索台北巷弄裡的美好咖啡時光，<br>
+                    找到最適合今天心情的那間咖啡廳。
+                </p>
+
+                <a href="#explore" class="primary-button">
+                    開始探索 →
+                </a>
+            </div>
+        </section>
+
+        <!-- 搜尋咖啡廳 -->
+        <section class="search-section">
+            <div class="section-heading">
+                <p class="eyebrow">DISCOVER YOUR PLACE</p>
+                <h2>今天想去哪間咖啡廳？</h2>
+            </div>
+
+            <div class="search-box">
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="搜尋咖啡廳名稱或地區..."
+                >
+                <button
+                    type="button"
+                    class="search-clear-btn"
+                    id="clearSearchButton"
+                    aria-label="清除搜尋文字"
+                >
+                    &times;
+                </button>
+                <button type="button" id="searchButton">搜尋</button>
+            </div>
+        </section>
+
+        <!-- 探索咖啡廳 -->
+        <section class="explore-section" id="explore">
+
+            <div class="section-heading">
+                <p class="eyebrow">EXPLORE TAIPEI</p>
+                <h2>探索台北咖啡廳</h2>
+                <p>Discover a little corner of happiness.</p>
+            </div>
+
+            <div class="filter-list">
+                <button class="filter-btn active" data-area="all">全部</button>
+                <button class="filter-btn" data-area="中山區">中山區</button>
+                <button class="filter-btn" data-area="大安區">大安區</button>
+                <button class="filter-btn" data-area="信義區">信義區</button>
+                <button class="filter-btn" data-area="中正區">中正區</button>
+                <button class="filter-btn" data-area="大同區">大同區</button>
+                <button class="filter-btn" data-area="松山區">松山區</button>
+                <button class="filter-btn" data-area="士林區">士林區</button>
+                <button class="filter-btn" data-area="內湖區">內湖區</button>
+                <button class="filter-btn" data-area="南港區">南港區</button>
+                <button class="filter-btn" data-area="萬華區">萬華區</button>
+            </div>
+
+            <div class="quick-filter-bar">
+                <button
+                    type="button"
+                    class="toggle-chip"
+                    id="toggleUnlimitedTime"
+                    aria-pressed="false"
+                >
+                    ⏱ 只看不限時
+                </button>
+
+                <button
+                    type="button"
+                    class="toggle-chip"
+                    id="toggleHasOutlet"
+                    aria-pressed="false"
+                >
+                    🔌 有插座
+                </button>
+
+                <button
+                    type="button"
+                    class="reset-filter-btn"
+                    id="resetFiltersBtn"
+                >
+                    重設篩選
+                </button>
+            </div>
+
+            <p class="result-count" id="resultCount"></p>
+
+            <div class="cafe-grid" id="cafeList">
+                <!-- 咖啡廳資料由 JavaScript 載入 -->
+            </div>
+
+        </section>
+
+        <!-- 心情推薦 -->
+        <section class="recommend-section" id="recommend">
+
+            <div class="section-heading">
+                <p class="eyebrow">FIND YOUR MOOD</p>
+                <h2>依照今天的心情探索</h2>
+            </div>
+
+            <div class="mood-grid">
+
+                <div class="mood-card">
+                    <span>📖</span>
+                    <h3>讀書工作</h3>
+                    <p>尋找安靜舒適的空間</p>
+                </div>
+
+                <div class="mood-card">
+                    <span>☕</span>
+                    <h3>約會聊天</h3>
+                    <p>享受悠閒的相處時光</p>
+                </div>
+
+                <div class="mood-card">
+                    <span>📷</span>
+                    <h3>拍照打卡</h3>
+                    <p>收藏漂亮的咖啡廳</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- AI Coffee Mood -->
+        <section class="ai-mood-section" id="ai-mood">
+
+            <div class="ai-mood-container">
+
+                <div class="section-heading">
+                    <p class="eyebrow">DISCOVER YOUR COFFEE PERSONALITY</p>
+                    <h2>What's Your Coffee Mood?</h2>
+                    <p>透過幾個小問題，探索你的咖啡人格，找到最適合今天的咖啡時光。</p>
+                </div>
+
+                <div class="ai-mood-intro">
+
+                    <div class="ai-mood-text">
+                        <span class="ai-mood-label">
+                            A LITTLE QUIZ, A LITTLE MAGIC
+                        </span>
+
+                        <h3>
+                            今天的你，<br>
+                            是哪一種咖啡人格？
+                        </h3>
+
+                        <p>
+                            是溫柔療癒的拿鐵，還是充滿個性的濃縮咖啡？
+                            讓 AI 帶你認識自己的咖啡個性，
+                            找到適合你的咖啡廳，安排一場專屬午後。
+                        </p>
+
+                        <button
+                            type="button"
+                            class="primary-button"
+                            id="startQuizBtn"
+                        >
+                            探索我的咖啡人格 →
+                        </button>
+                    </div>
+
+                    <div class="ai-mood-decoration">
+                        <span>☕</span>
+                        <p>
+                            Find your own<br>
+                            little coffee moment.
+                        </p>
+                    </div>
+
+                </div>
+
+                <!-- 問答區：之後由 JavaScript 動態產生 -->
+                <div id="coffeeQuiz" class="coffee-quiz" hidden>
+                </div>
+
+                <!-- AI 分析結果 -->
+                <div id="coffeeResult" class="coffee-result" hidden>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- 我的收藏 -->
+        <section class="favorites-section" id="favorites">
+
+            <div class="section-heading">
+                <p class="eyebrow">YOUR COLLECTION</p>
+                <h2>我的口袋名單</h2>
+                <p>把喜歡的咖啡廳收藏起來。</p>
+            </div>
+
+            <div id="favoriteList">
+                <p>目前還沒有收藏的咖啡廳。</p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- 咖啡廳詳細資訊視窗 -->
+    <div class="modal" id="cafeModal">
+
+        <div class="modal-content">
+
+            <button
+                class="modal-close"
+                id="closeModal"
+                aria-label="關閉視窗"
+            >
+                &times;
+            </button>
+
+            <img
+                src=""
+                alt="咖啡廳照片"
+                id="modalImage"
+            >
+
+            <div class="modal-gallery" id="modalGallery"></div>
+
+            <div class="modal-info">
+
+                <p class="eyebrow" id="modalArea"></p>
+
+                <h2 id="modalName"></h2>
+
+                <div class="modal-feature-block" id="modalHighlightsSection">
+                    <h3>招牌特色</h3>
+                    <div class="modal-chips" id="modalHighlightsList"></div>
+                </div>
+
+                <p
+                    class="modal-description"
+                    id="modalDescription"
+                ></p>
+
+                <div class="modal-details">
+
+                    <p class="modal-address-row">
+                        <strong>地址：</strong>
+                        <span id="modalAddress"></span>
+                        <button
+                            type="button"
+                            class="copy-address-btn"
+                            id="copyAddressBtn"
+                        >
+                            複製地址
+                        </button>
+                    </p>
+
+                    <p>
+                        <strong>營業時間：</strong>
+                        <span id="modalHours"></span>
+                    </p>
+
+                    <p>
+                        <strong>用餐時間：</strong>
+                        <span id="modalTimeLimit"></span>
+                    </p>
+
+                    <p>
+                        <strong>插座資訊：</strong>
+                        <span id="modalOutlet"></span>
+                    </p>
+
+                    <p>
+                        <strong>適合情境：</strong>
+                        <span id="modalMood"></span>
+                    </p>
+
+                </div>
+
+                <div class="modal-feature-block" id="modalMenuSection">
+                    <h3>推薦餐點</h3>
+                    <ul class="modal-menu-list" id="modalMenuList"></ul>
+                </div>
+
+                <button
+                    class="favorite-btn"
+                    id="modalFavorite"
+                >
+                    ♡ 收藏咖啡廳
+                </button>
+
+                <!-- 訪客留言 -->
+                <div class="modal-feature-block modal-review-section">
+                    <h3>訪客心得與留言 <span id="modalReviewCount"></span></h3>
+
+                    <form class="review-form" id="modalReviewForm">
+                        <input
+                            type="text"
+                            id="reviewAuthorInput"
+                            placeholder="你的暱稱（選填，預設為咖啡控）"
+                            maxlength="20"
+                        >
+
+                        <textarea
+                            id="reviewTextInput"
+                            rows="2"
+                            placeholder="分享這間店的氣氛、咖啡口感或美食心得..."
+                            maxlength="200"
+                            required
+                        ></textarea>
+
+                        <button type="submit" class="review-submit-btn">
+                            送出留言
+                        </button>
+                    </form>
+
+                    <ul class="review-list" id="modalReviewList"></ul>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- 回到頂部 -->
+    <button
+        type="button"
+        class="back-to-top"
+        id="backToTopBtn"
+        aria-label="回到頂部"
+        title="回到頂部"
+    >
+        ↑
+    </button>
+
+    <!-- 頁尾 -->
+    <footer>
+        <h2>Cafe Mood.</h2>
+        <p>Find your cafe, match your mood.</p>
+        <p>© 2026 Cafe Mood. All rights reserved.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
